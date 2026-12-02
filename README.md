@@ -141,12 +141,6 @@ Need help, found a bug, or have an idea? Join the Discord.
 
 ---
 
-<div align="center">
-  <img src="docs/footer.png" alt="AniHub" width="640" />
-  <br /><br />
   If AniHub made your watching better, please consider giving it a ⭐
-  <br /><br />
-  <sub>Hatsune Miku &copy; Crypton Future Media, INC. &mdash; <a href="https://piapro.net">www.piapro.net</a>. Character artwork used under the <a href="https://piapro.net/intl/en_for_creators.html">Piapro Character License</a>.</sub>
-</div>
 
 &copy; 2026 **AniHub**. All Rights Reserved.
