@@ -1,11 +1,20 @@
 <div align="center">
-  <img src="docs/logo.png" alt="AniHub Logo" width="120" />
-  <h1>AniHub</h1>
-  <br />
-  <h3>Watch. Track. Make it yours.</h3>
+  <img src="docs/banner.png" alt="AniHub - Watch. Track. Make it yours." width="100%" />
 
-  [![Downloads](https://img.shields.io/github/downloads/Godzilla679/AniHub/total?style=flat&label=Downloads&color=2ed573)](https://github.com/Godzilla679/AniHub/releases)
+  <br />
+
+  <!-- Real, live counters from GitHub Releases -->
+  <a href="https://github.com/Godzilla679/AniHub/releases">
+    <img src="https://img.shields.io/github/downloads/Godzilla679/AniHub/total?style=for-the-badge&logo=github&label=TOTAL%20DOWNLOADS&labelColor=1b1030&color=ff4d94" alt="Total downloads" />
+  </a>
+  <a href="https://github.com/Godzilla679/AniHub/releases/latest">
+    <img src="https://img.shields.io/github/downloads/Godzilla679/AniHub/latest/total?style=for-the-badge&label=LATEST%20RELEASE&labelColor=1b1030&color=7c4dff" alt="Latest release downloads" />
+  </a>
+
+  <br /><br />
+
   [![Latest Release](https://img.shields.io/github/v/release/Godzilla679/AniHub?style=flat&color=ff4d94)](https://github.com/Godzilla679/AniHub/releases/latest)
+  [![Stars](https://img.shields.io/github/stars/Godzilla679/AniHub?style=flat&color=ffd54f)](https://github.com/Godzilla679/AniHub/stargazers)
   [![Discord](https://img.shields.io/badge/Community-Discord-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.gg/Cvs4Svcqs7)
   ![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat&logo=android&logoColor=white)
 
@@ -27,7 +36,7 @@
 *   **Trending & Top Rated**: Poster rails powered by AniList and MyAnimeList.
 
 ### 🔍 **Search, Schedule & Details**
-*   **Smart Search + Sort & Filter**: Find any series or movie fast.
+*   **Smart Search + Sort & Filter**: Find any series or movie fast. Genres, themes and demographics use MyAnimeList's official lists, and AniList tags can be combined on top.
 *   **Airing Schedule**: See what airs each day of the week.
 *   **Rich Detail Page**: Synopsis, genres, studio, score, and the full episode list (list or grid view).
 *   **Sub / Dub Switch**: Pick your audio per episode.
@@ -99,6 +108,8 @@ Import it in **Settings → UI & Theme → Custom Themes → Import theme file**
 <div align="center">
   The latest signed APK is always on the Releases page.
   <br><br>
+  <img src="https://img.shields.io/github/downloads/Godzilla679/AniHub/total?style=flat-square&label=Downloaded&color=ff4d94&suffix=%20times" alt="Downloads counter" />
+  <br><br>
   <a href="https://github.com/Godzilla679/AniHub/releases/latest">
     <img src="https://img.shields.io/badge/Download_APK-ff4d94?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
   </a>
@@ -127,5 +138,15 @@ Need help, found a bug, or have an idea? Join the Discord.
 > **Legal Disclaimer / DMCA:** AniHub does not host, store, upload, or distribute any media files on its servers. This project functions solely as a client interface that indexes and provides access to content from publicly available third-party sources.
 > AniHub does not own or control any third-party content, and availability may vary depending on external providers.
 > For copyright or legal concerns regarding specific media, please contact the respective hosting providers or rights holders directly.
+
+---
+
+<div align="center">
+  <img src="docs/footer.png" alt="AniHub" width="640" />
+  <br /><br />
+  If AniHub made your watching better, please consider giving it a ⭐
+  <br /><br />
+  <sub>Hatsune Miku &copy; Crypton Future Media, INC. &mdash; <a href="https://piapro.net">www.piapro.net</a>. Character artwork used under the <a href="https://piapro.net/intl/en_for_creators.html">Piapro Character License</a>.</sub>
+</div>
 
 &copy; 2026 **AniHub**. All Rights Reserved.
