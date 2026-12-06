@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open in AniHub</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+       background:#090c14;color:#f5eedc;font-family:system-ui,sans-serif;text-align:center;padding:24px}
+  a.btn{display:inline-block;margin:8px;padding:12px 22px;border-radius:12px;background:#ff4d94;
+        color:#fff;text-decoration:none;font-weight:600}
+  a.alt{background:#2a2f3f}
+  p{color:#aab}
+</style>
+</head>
+<body>
+<div>
+  <h2 id="title">Opening AniHub…</h2>
+  <p id="msg">If the app does not open, you probably don't have it yet.</p>
+  <a class="btn" id="open" href="#">Open in AniHub</a>
+  <a class="btn alt" href="https://github.com/Godzilla679/AniHub">Get AniHub</a>
+</div>
+<script>
+  var q = new URLSearchParams(location.search);
+  var id = q.get("id") || "", ep = q.get("ep") || "1", t = q.get("t") || "";
+  var deep = "anihub://watch?id=" + encodeURIComponent(id) + "&ep=" + encodeURIComponent(ep);
+  if (t) document.getElementById("title").textContent = t + " · Episode " + ep;
+  document.getElementById("open").href = deep;
+  // Installed: the app opens. Not installed: the button/Get AniHub stay on screen.
+  if (id) setTimeout(function () { location.href = deep; }, 300);
+</script>
+</body>
+</html>
